@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loopcache-sglang"
+version = "0.1.0+sglang.0.5.9"
+description = "LoopCache self-speculative decoding for SGLang"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "sglang==0.5.9",
+    "torch==2.9.1",
+    "transformers==4.57.1",
+    "accelerate>=1.10",
+    "einops>=0.8",
+    "sentencepiece>=0.2",
+]
+
+[tool.setuptools]
+packages = ["loopcache_sglang"]
